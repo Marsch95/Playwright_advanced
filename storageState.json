@@ -1,0 +1,29 @@
+{
+  "cookies": [
+    {
+      "name": "session-username",
+      "value": "standard_user",
+      "domain": "www.saucedemo.com",
+      "path": "/",
+      "expires": 1754564367,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.saucedemo.com",
+      "localStorage": [
+        {
+          "name": "backtrace-guid",
+          "value": "56db3e19-3db6-4eb5-8d09-40b4949c3496"
+        },
+        {
+          "name": "backtrace-last-active",
+          "value": "1754563766835"
+        }
+      ]
+    }
+  ]
+}

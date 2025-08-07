@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+
+# Playwright test output
+html-report/
+test-results/
+
+# VS Code settings
+.vscode/
+
+# Environment files
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Playwright traces and videos
+*.zip
+*.webm
+*.png
+
+# Accessibility and other generated reports
+accessibility-report/
+axe-violations-report*.json
+
+# Misc
+npm-debug.log*
+yarn-error.log*

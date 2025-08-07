@@ -1,0 +1,9 @@
+# Test Cases for https://the-internet.herokuapp.com/dropdown
+
+## Functional Tests
+1. Verify the dropdown is present and visible on the page.
+2. Verify the default selected option is "Please select an option".
+3. Verify Option 1 can be selected and is marked as selected after selection.
+4. Verify Option 2 can be selected and is marked as selected after selection.
+5. Verify only one option can be selected at a time.
+
